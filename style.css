@@ -16,7 +16,7 @@
   box-sizing: border-box;
 }
 
-body, html {
+body {
   background: var(--fundo);
 }
 
@@ -40,13 +40,30 @@ body, html {
   object-fit: contain;    /* não distorce a imagem */
 }
 
+/* Página dupla: duas metades coladas, sem espaço entre elas */
+.dupla {
+  display: flex;
+  flex-shrink: 0;
+}
+
+/* Cada metade usa no máximo metade do espaço, para as duas aparecerem juntas */
+#zine .dupla img {
+  max-width: 42.5vw;
+}
+
 /* Em telas de toque, o deslize "encaixa" em cada página */
 @media (pointer: coarse) {
   #zine {
     scroll-snap-type: x mandatory;
   }
 
-  #zine img {
+  /* "> *" = cada página solta ou cada dupla */
+  #zine > * {
     scroll-snap-align: center;
   }
+}
+
+/* Tira o contorno que o navegador desenha em volta da faixa selecionada */
+#zine:focus {
+  outline: none;
 }

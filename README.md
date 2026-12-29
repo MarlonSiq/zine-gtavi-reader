@@ -13,6 +13,10 @@ Site simples para ler um zine com rolagem horizontal.
 2. Para mais páginas, copie uma linha `<img>` no `index.html` e mude o número.
 3. Se suas imagens forem `.png`, mude a extensão também no `index.html`.
 
+## Páginas duplas
+Exporte as duas metades separadas e coloque as duas dentro de `<div class="dupla">` no `index.html`.
+Primeiro a metade esquerda, depois a direita.
+
 ## Ajustes rápidos
 - Espaço entre páginas: `gap` no `style.css`
 - Tamanho das páginas: `85vh`, `85dvh` e `85vw`
